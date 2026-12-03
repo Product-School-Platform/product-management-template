@@ -1,4 +1,4 @@
-# GTM Strategy & Success Dashboard (Module 6)
+# GTM Launch Plan & Success Dashboard (Module 6)
 
 > **Module 6 · ★ Deliverable 6.** Repo file `06-launch/gtm-and-dashboard.md`, part of your submission.
 > Do the lab in the **Module 6 · Lab Guide** (linked from the Module 6 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.

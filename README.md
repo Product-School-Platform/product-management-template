@@ -2,7 +2,7 @@
 
 > My final project for Product School's **Product Management** certification. One product concept, **StreamLine Spotlight** or **RouteLogic Velocity** (or my own initiative), taken from a raw problem to a launch-ready concept across six in-class labs, no homework required.
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it `pm-final-project`, choose **Public**, and fill in one folder per module as you go. The Final Project Deliverables Builder reads your files straight from GitHub, which only works on a public repo. This is an **individual project**: your work is yours alone.
+This is a **template repo**. Click **Use this template → Create a new repository**, name it `pm-final-project`, choose **Public**, and fill in one folder per module as you go. The Final Project Deliverables Builder reads your files straight from GitHub, which only works on a public repo, so keep anything confidential out of it. This is an **individual project**: your work is yours alone.
 
 ---
 
@@ -18,7 +18,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 | 4 | **Roadmap, PRD & Prototype** | M4 | ☐ | `04-roadmap/roadmap-prd-prototype.md` |
 | 4 | **PRD & Prototype Sprint** | M4 | ☐ | `04-roadmap/prd-and-prototype.md` |
 | 5 | **Experimentation Plan** | M5 | ☐ | `05-experimentation/experimentation-plan.md` |
-| 6 | **GTM Strategy & Success Dashboard** | M6 | ☐ | `06-launch/gtm-and-dashboard.md` |
+| 6 | **GTM Launch Plan & Success Dashboard** | M6 | ☐ | `06-launch/gtm-and-dashboard.md` |
 | ★ | **Final Project Presentation** (your deliverables + your individual insights on the course) | M6 | ☐ | `final-presentation.html`, downloaded from the Final Project Deliverables Builder |
 
 ## The project in one sentence
