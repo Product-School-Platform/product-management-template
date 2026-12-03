@@ -1,14 +1,17 @@
-# PRD & Prototype Sprint
+# PRD & Prototype Sprint (Module 4)
 
-> **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 2 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It deepens the top feature from your `roadmap-prd-prototype.md` and feeds the **Roadmap, PRD & Prototype** slide of your Module 6 deck.
+> **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md`, part of your submission.
+> Do the lab in the **Module 4 · Lab 2 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
+> It deepens the top feature from your `roadmap-prd-prototype.md`.
 
-## Responses
+## Pick & scope with MoSCoW
+- **The "Now" feature you are scoping (name and one-line core description):** _(not filled in)_
+- **Your finalized Must-Haves (after overriding the AI):** _(not filled in)_
+- **What you demoted from Must to Should or Won't, and why:** _(not filled in)_
 
-- **The "Now" feature I'm scoping (name + one-line core description):** _(not filled in)_
-- **My finalized Must-Haves (after overriding the AI):** _(not filled in)_
-- **What I demoted from Must → Should/Won't, and why:** _(not filled in)_
-- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
-- **Where the prototype revealed a gap in my PRD logic (what I updated):** _(not filled in)_
-- **My shareable prototype URL:** _(not filled in)_
+## Generate your Simplified PRD
+- **One thing your PRD makes explicit that a vague brief would have missed:** _(not filled in)_
+
+## Prompt-to-prototype sprint
+- **Where the prototype revealed a gap in your PRD logic (what you updated):** _(not filled in)_
+- **Your prototype, as a link or a screenshot:** _(not filled in)_

@@ -2,7 +2,7 @@
 
 > My final project for Product School's **Product Management** certification. One product concept, **StreamLine Spotlight** or **RouteLogic Velocity** (or my own initiative), taken from a raw problem to a launch-ready concept across six in-class labs, no homework required.
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it something like `pm-final-project`, and fill in one folder per module as you go. This is an **individual project**: your work is yours alone.
+This is a **template repo**. Click **Use this template → Create a new repository**, name it `pm-final-project`, choose **Public**, and fill in one folder per module as you go. The Final Project Deliverables Builder reads your files straight from GitHub, which only works on a public repo, so keep anything confidential out of it. This is an **individual project**: your work is yours alone.
 
 ---
 
@@ -18,9 +18,8 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 | 4 | **Roadmap, PRD & Prototype** | M4 | ☐ | `04-roadmap/roadmap-prd-prototype.md` |
 | 4 | **PRD & Prototype Sprint** | M4 | ☐ | `04-roadmap/prd-and-prototype.md` |
 | 5 | **Experimentation Plan** | M5 | ☐ | `05-experimentation/experimentation-plan.md` |
-| 6 | **GTM Strategy & Success Dashboard** | M6 | ☐ | `06-launch/gtm-and-dashboard.md` |
-| 6 | **Individual Insights** (reflection) | M6 | ☐ | Filled in on the Final Project Deliverables Builder |
-| ★ | **Final Project Presentation** (the deck you submit) | M6 | ☐ | Downloaded from the builder and submitted with your repo link |
+| 6 | **GTM Launch Plan & Success Dashboard** | M6 | ☐ | `06-launch/gtm-and-dashboard.md` |
+| ★ | **Final Project Presentation** (your deliverables + your individual insights on the course) | M6 | ☐ | `final-presentation.html`, downloaded from the Final Project Deliverables Builder |
 
 ## The project in one sentence
 
@@ -30,7 +29,7 @@ ___
 
 ## How to submit
 
-- In Module 6, open the **Final Project Deliverables Builder** (linked from the Module 6 deck). It pulls your deliverables from this repo, then you add your individual insights and download your presentation as an HTML file.
+- In Module 6, open the **Final Project Deliverables Builder** (linked from the Module 6 deck). It pulls your deliverables from this repo, then you add your individual insights in the builder and download your presentation as an HTML file, which you commit to this repo.
 - You have **7 days** from the day your cohort ends to submit your presentation and the link to this repo on the learning platform.
 
 ## Repo structure
@@ -51,6 +50,7 @@ pm-final-project/
 │   └── prd-and-prototype.md               ← M4 lab 2: PRD + prototype
 ├── 05-experimentation/
 │   └── experimentation-plan.md            ← M5: experimentation plan          ★ Deliverable 5
-└── 06-launch/
-    └── gtm-and-dashboard.md               ← M6: GTM plan + success dashboard  ★ Deliverable 6
+├── 06-launch/
+│   └── gtm-and-dashboard.md               ← M6: GTM plan + success dashboard  ★ Deliverable 6
+└── final-presentation.html                ← M6: your final presentation, from the builder  ★
 ```
