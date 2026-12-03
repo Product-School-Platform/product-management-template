@@ -1,23 +1,24 @@
-# Roadmap, PRD & Prototype
+# Roadmap, PRD & Prototype (Module 4)
 
-> **Module 4 · ★ Deliverable 4.** Repo file `04-roadmap/roadmap-prd-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 1 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
+> **Module 4 · ★ Deliverable 4.** Repo file `04-roadmap/roadmap-prd-prototype.md`, part of your submission.
+> Do the lab in the **Module 4 · Exercise 1 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
 > It becomes the **Roadmap, PRD & Prototype** slide of your Module 6 final deck. (Your Module 4 · Exercise 2 PRD sprint lands in `prd-and-prototype.md`.)
 
-## High-level product roadmap
+## Your strategic anchors
+- **Persona (Module 2): who are you solving for?:** _(not filled in)_
+- **Primary success metric (Module 3): your leading indicator:** _(not filled in)_
+- **Moment of misery (Module 2): the specific friction blocking the goal:** _(not filled in)_
+- **Guardrail metric (Module 3): what must not drop or break:** _(not filled in)_
 
-_Future direction, key milestones, and phased execution over time._
+## Scan the backlog & set a human baseline
+- **Your instinctive "quick wins" before touching the AI (2 to 3 feature IDs and why):** _(not filled in)_
 
-_____
+## Audit, override & decide
+- **Where you overrode the AI (feature, old and new score, why):** _(not filled in)_
+- **Did the AI over-value a Sales or Engineering request your Module 2 interviews do not support?:** _(not filled in)_
+- **Did it underweight something your Module 3 cohort or funnel data strongly supports?:** _(not filled in)_
 
-## PRD snippets
-
-_The key elements of your simplified PRD._
-
-_____
-
-## Wireframes / prototype
-
-_A visual or interactive model of your proposed solution._
-
-_[screenshot or link to your prototype]_
+## Generate your interactive roadmap
+- **Your "Now" lane: the 2 to 3 quick wins you will build first:** _(not filled in)_
+- **What you cut, and the "no" you are protecting the scope from:** _(not filled in)_
+- **Prototype or roadmap screenshot link:** _(not filled in)_
