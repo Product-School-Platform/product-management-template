@@ -1,8 +1,8 @@
 # GTM Strategy & Success Dashboard (Module 6)
 
 > **Module 6 · ★ Deliverable 6.** Repo file `06-launch/gtm-and-dashboard.md`, part of your submission.
-> Do the lab in the **Module 6 · Exercise Guide** (linked from the Module 6 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **GTM Strategy & Success Dashboard** slide of your Module 6 final deck.
+> Do the lab in the **Module 6 · Lab Guide** (linked from the Module 6 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
+> It becomes the **GTM Launch Plan & Success Dashboard** slide of your Module 6 final deck.
 
 ## Get your prior work ready
 - **The feature you are launching, from your Module 4 PRD (one feature, not a list):** _(not filled in)_
@@ -30,7 +30,7 @@
 - **Budget and resource gaps:** _(not filled in)_
 - **Timeline: Phase 1 beta, Phase 2 launch moment, Phase 3 post-launch:** _(not filled in)_
 
-## Define how you will know it worked
+## Define how you'll know it worked
 - **Success metrics: 2 to 3 that match your GTM goal:** _(not filled in)_
 - **Bad signal to watch for:** _(not filled in)_
 - **Most likely post-launch decision (double down, iterate, pivot or deprioritize) and what would trigger it:** _(not filled in)_

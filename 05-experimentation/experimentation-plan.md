@@ -1,7 +1,7 @@
 # Experimentation Plan (Module 5)
 
 > **Module 5 · ★ Deliverable 5.** Repo file `05-experimentation/experimentation-plan.md`, part of your submission.
-> Do the lab in the **Module 5 · Exercise Guide** (linked from the Module 5 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
+> Do the lab in the **Module 5 · Lab Guide** (linked from the Module 5 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
 > It becomes the **Experimentation Plan** slide of your Module 6 final deck.
 
 ## Get your documents ready

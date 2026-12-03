@@ -7,7 +7,6 @@
 > The user is currently forced to…
 > We must solve [business risk] by addressing [user pain]…
 > For **[who]**, we will **[value]** because **[urgent why]**.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
 
 ## Responses
 - **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_

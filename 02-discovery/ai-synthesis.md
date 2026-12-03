@@ -2,7 +2,7 @@
 
 > **Module 2 · Lab 1.** Repo file `02-discovery/ai-synthesis.md`, part of your submission.
 > Do the lab in the **Module 2 · Exercise 1 Guide** (linked from the Module 2 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Research & Competitive Analysis** slide of your Module 6 final deck, alongside `competitive-and-journey.md`.
+> It is supporting work for your `competitive-and-journey.md`, which builds on it.
 
 ## Responses
 - **Moment of misery / red flag #1:** _(not filled in)_
